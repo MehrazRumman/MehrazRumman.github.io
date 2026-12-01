@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dengue in Bangladesh 2000–2026: hotspots, deaths and seasonality</title>
+  <meta name="description" content="Open analysis of dengue in Bangladesh, 2000–2026: hotspot maps by division and district, deaths, case fatality and seasonality from DGHS data.">
+  <meta name="author" content="Mehraz Hossain Rumman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://mehrazrumman.github.io/projects/dengue-bangladesh/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mehraz Hossain Rumman">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://mehrazrumman.github.io/projects/dengue-bangladesh/">
+  <meta property="og:title" content="Dengue in Bangladesh 2000–2026: hotspots, deaths and seasonality">
+  <meta property="og:description" content="Open analysis of dengue in Bangladesh, 2000–2026: hotspot maps by division and district, deaths, case fatality and seasonality from DGHS data.">
+  <meta property="og:image" content="https://mehrazrumman.github.io/assets/img/dengue-map.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="633">
+  <meta property="og:image:alt" content="Maps of dengue cases per 100,000 people by division in Bangladesh, 2025 compared with 2026">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dengue in Bangladesh 2000–2026: hotspots, deaths and seasonality">
+  <meta name="twitter:description" content="Open analysis of dengue in Bangladesh, 2000–2026: hotspot maps by division and district, deaths, case fatality and seasonality from DGHS data.">
+  <meta name="twitter:image" content="https://mehrazrumman.github.io/assets/img/dengue-map.webp">
+  <meta name="twitter:image:alt" content="Maps of dengue cases per 100,000 people by division in Bangladesh, 2025 compared with 2026">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mehrazrumman.github.io/projects/dengue-bangladesh/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mehraz Hossain Rumman",
+            "item": "https://mehrazrumman.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dengue in Bangladesh",
+            "item": "https://mehrazrumman.github.io/projects/dengue-bangladesh/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://mehrazrumman.github.io/projects/dengue-bangladesh/#article",
+        "headline": "Dengue in Bangladesh: hot zones, burden and deaths (2000–2026)",
+        "description": "Hotspot maps by division and district, deaths, case fatality and seasonality of dengue in Bangladesh from DGHS surveillance data.",
+        "url": "https://mehrazrumman.github.io/projects/dengue-bangladesh/",
+        "mainEntityOfPage": "https://mehrazrumman.github.io/projects/dengue-bangladesh/",
+        "image": "https://mehrazrumman.github.io/assets/img/dengue-map.webp",
+        "inLanguage": "en",
+        "datePublished": "2026-10-23",
+        "dateModified": "2026-10-23",
+        "author": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "publisher": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "about": [
+          "Dengue",
+          "Bangladesh",
+          "Epidemiology",
+          "Public health data"
+        ],
+        "spatialCoverage": {
+          "@type": "Country",
+          "name": "Bangladesh"
+        },
+        "temporalCoverage": "2000/2026",
+        "isBasedOn": "https://github.com/MehrazRumman/dengue-analysis",
+        "keywords": "dengue Bangladesh, dengue 2026, dengue hotspot, DGHS dengue data, Barishal, Khulna, case fatality rate"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Mehraz Hossain Rumman, home">
+        <span class="brand-mark" aria-hidden="true">MR</span>
+        <span class="brand-name">Mehraz Rumman</span>
+      </a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/resume/">Résumé</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#analysis">Analysis</a></li>
+        <li><a href="/#open-source">Open Source</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li class="nav-contact-item"><a href="/#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-solid btn-sm nav-cta" href="/#contact">Get in touch</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container page">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol><li><a href="/">Mehraz Hossain Rumman</a></li><li aria-current="page">Dengue in Bangladesh</li></ol>
+      </nav>
+      <header class="page-head">
+        <p class="eyebrow">Data analysis · Public health · 2000–2026</p>
+        <h1 class="page-title">Dengue in Bangladesh: hot zones, burden and deaths</h1>
+        <p class="page-lead">An open, reproducible analysis of where dengue strikes Bangladesh, how the hot zones shift from year to year, and who dies. It combines DGHS surveillance data, district case counts, 2022 census populations, climate data and map boundaries in one Jupyter notebook. Figures run to 21 October 2026.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="https://github.com/MehrazRumman/dengue-analysis/blob/main/notebooks/dengue_analysis.ipynb" target="_blank" rel="noopener">Read the notebook <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/MehrazRumman/dengue-analysis" target="_blank" rel="noopener">Repository and data <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <div class="prose">
+        <figure><a href="https://github.com/MehrazRumman/dengue-analysis/blob/main/figures/04_map_cases_2025_vs_2026.png" target="_blank" rel="noopener"><img src="/assets/img/dengue-map.webp" alt="Maps of dengue cases per 100,000 people by division in Bangladesh, 2025 compared with 2026" width="1200" height="633" loading="lazy"></a><figcaption>Cases per 100,000 people by division, 2025 vs 2026.</figcaption></figure>
+
+        <h2>Summary</h2>
+        <p>Dengue in Bangladesh has changed from an occasional outbreak into an epidemic that returns every year. <strong>By case count, 2026 is already the second-worst year on record, behind only 2023.</strong> By 21 October it had passed the full-year totals for 2019, 2024 and 2025. For comparison, all of 2000–2018 added together came to about 50,000 cases.</p>
+
+        <table>
+          <thead><tr><th>Year</th><th class="num">Hospitalised cases</th><th class="num">Deaths</th><th class="num">Case fatality</th></tr></thead>
+          <tbody>
+            <tr><td>2019</td><td class="num">101,354</td><td class="num">179</td><td class="num">0.18%</td></tr>
+            <tr><td>2023 (record)</td><td class="num"><strong>321,179</strong></td><td class="num"><strong>1,705</strong></td><td class="num">0.53%</td></tr>
+            <tr><td>2024</td><td class="num">101,214</td><td class="num">575</td><td class="num">0.57%</td></tr>
+            <tr><td>2025</td><td class="num">102,861</td><td class="num">413</td><td class="num">0.40%</td></tr>
+            <tr><td>2026 (to 21 Oct)</td><td class="num"><strong>116,990</strong></td><td class="num">364</td><td class="num">0.31%</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Key findings</h2>
+        <ol>
+          <li><strong>2026 has about twice as many cases as 2025 at the same point in the year.</strong> Weeks 1–39 had 81,589 cases against 41,089 in 2025. September 2026, with 43,774 cases, was the busiest month since 2023.</li>
+          <li><strong>Barishal has the highest burden for its population.</strong> It had 231 cases per 100,000 people in 2025, 3.8× the national rate, and was a hotspot in 5 of the last 7 years.</li>
+          <li><strong>Khulna is the emerging hot zone.</strong> Its cases have more than doubled, and it now has the highest dengue death rate in the country at 2.6 per million people.</li>
+          <li><strong>The same districts are hot zones every year.</strong> Dhaka, Barisal, Pirojpur, Barguna, Madaripur and Narail were in the national top 10 for cases per person in every year with usable district data.</li>
+          <li><strong>Most deaths happen in Dhaka city, but that share is falling.</strong> The two Dhaka city corporations had 31% of 2025 cases but 63% of deaths, partly because the sickest patients are referred there. In 2026 the share fell to 40%.</li>
+          <li><strong>Women die at about twice the rate of men once hospitalised</strong>, every year, although about 60% of patients are men.</li>
+          <li><strong>Risk rises with age.</strong> Most patients are 16–35, but the case fatality rate passes 1% after age 60.</li>
+          <li><strong>The season is predictable.</strong> 82–95% of each year's cases come in July–November, and cases follow temperature 2–3 months earlier.</li>
+        </ol>
+        <figure><a href="https://github.com/MehrazRumman/dengue-analysis/blob/main/figures/03_hotspot_heatmap_division_year.png" target="_blank" rel="noopener"><img src="/assets/img/dengue-heat.webp" alt="Heatmaps of dengue incidence and relative risk by division, 2020 to 2026" width="720" height="279" loading="lazy"></a><figcaption>Relative risk by division, 2020–2026.</figcaption></figure>
+        <figure><a href="https://github.com/MehrazRumman/dengue-analysis/blob/main/figures/09_weekly_2026_vs_2025.png" target="_blank" rel="noopener"><img src="/assets/img/dengue-weekly.webp" alt="Weekly dengue cases in 2026 compared with 2025" width="720" height="320" loading="lazy"></a><figcaption>2026 vs 2025, week by week.</figcaption></figure>
+
+        <h2>Data and methods</h2>
+        <p>Cases are hospitalised dengue cases reported to the Directorate General of Health Services (DGHS). Incidence is cases per 100,000 people using the 2022 census. A division's relative risk is its incidence divided by the national incidence for the same year: 1.75× or more is a hotspot, 1.25–1.75× is elevated. Climate links are Spearman correlations between monthly cases and temperature or humidity 0–3 months earlier.</p>
+        <p>Sources include the DGHS dengue dashboard, Hossain et al. (2023) for 2000–2022, a Mendeley dataset of monthly cases and climate by division, district-level DGHS daily reports, Bangladesh Bureau of Statistics census figures and geoBoundaries maps. Every source is cited in the repository.</p>
+
+        <h2>Limitations</h2>
+        <ul>
+          <li>Only hospitalised, reported cases are counted, so true infections are higher.</li>
+          <li>Deaths are recorded where the patient dies, which inflates Dhaka's figures.</li>
+          <li>District data ends in early 2024, and populations are fixed at 2022 census figures.</li>
+        </ul>
+
+        <h2>Tools</h2>
+        <p>Python, pandas, GeoPandas, NumPy, matplotlib and Jupyter. Running the notebook rebuilds every table and figure from the raw data.</p>
+
+      </div>
+
+      <aside class="card page-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Need a Python or AdTech backend engineer?</h2>
+        <p>I'm Mehraz Hossain Rumman, a software engineer in Dhaka (UTC+6) building Django, FastAPI and ClickHouse backends for real-time ad-tech. I'm open to backend roles, remote or in Dhaka, and to freelance work.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0183c2a0c4b50eb969" target="_blank" rel="me noopener">Hire on Upwork <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="/resume/">Résumé</a>
+        </div>
+      </aside>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 class="related-head" id="related-title">More from Mehraz</h2>
+        <ul class="related-list">
+          <li><a class="card related-card" href="/"><span class="mono">Portfolio</span><span class="related-title">Everything on one page</span></a></li>
+          <li><a class="card related-card" href="/resume/"><span class="mono">Résumé</span><span class="related-title">Résumé: experience, skills, education</span></a></li>
+          <li><a class="card related-card" href="/projects/gortb/"><span class="mono">Go library</span><span class="related-title">GoRTB: OpenRTB 2.5 for Go</span></a></li>
+          <li><a class="card related-card" href="/projects/fastapi-inspector/"><span class="mono">Python package</span><span class="related-title">fastapi-inspector: FastAPI observability</span></a></li>
+          <li><a class="card related-card" href="/projects/bangladesh-road-accidents/"><span class="mono">Data analysis</span><span class="related-title">Bangladesh road accidents, 2021–2026</span></a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Mehraz Hossain Rumman</p>
+    <p class="muted">Python &amp; AdTech software engineer · Dhaka, Bangladesh</p>
+    <a class="to-top" href="#main">Top <span class="arr" aria-hidden="true">↑</span></a>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
