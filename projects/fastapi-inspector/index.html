@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fastapi-inspector — logging &amp; observability middleware for FastAPI</title>
+  <meta name="description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
+  <meta name="author" content="Mehraz Hossain Rumman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://mehrazrumman.github.io/projects/fastapi-inspector/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mehraz Hossain Rumman">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://mehrazrumman.github.io/projects/fastapi-inspector/">
+  <meta property="og:title" content="fastapi-inspector — logging &amp; observability middleware for FastAPI">
+  <meta property="og:description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
+  <meta property="og:image" content="https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The fastapi-inspector dashboard listing captured FastAPI request events">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="fastapi-inspector — logging &amp; observability middleware for FastAPI">
+  <meta name="twitter:description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
+  <meta name="twitter:image" content="https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp">
+  <meta name="twitter:image:alt" content="The fastapi-inspector dashboard listing captured FastAPI request events">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mehrazrumman.github.io/projects/fastapi-inspector/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mehraz Hossain Rumman",
+            "item": "https://mehrazrumman.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "fastapi-inspector",
+            "item": "https://mehrazrumman.github.io/projects/fastapi-inspector/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://mehrazrumman.github.io/projects/fastapi-inspector/#code",
+        "name": "fastapi-inspector",
+        "alternateName": "fastapi-observer",
+        "description": "Structured request logging, observability middleware and a built-in event dashboard for FastAPI, with in-memory, JSON, JSON Lines and SQLite storage.",
+        "url": "https://mehrazrumman.github.io/projects/fastapi-inspector/",
+        "codeRepository": "https://github.com/MehrazRumman/fastapi-observer",
+        "sameAs": [
+          "https://pypi.org/project/fastapi-inspector/",
+          "https://mehrazrumman.github.io/fastapi-observer/"
+        ],
+        "programmingLanguage": "Python",
+        "runtimePlatform": "Python 3.10–3.14",
+        "license": "https://opensource.org/licenses/MIT",
+        "keywords": "FastAPI, middleware, logging, observability, structured logging, dashboard, ASGI, Python",
+        "image": "https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp",
+        "dateCreated": "2026-02-16",
+        "dateModified": "2026-09-27",
+        "author": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "maintainer": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "mainEntityOfPage": "https://mehrazrumman.github.io/projects/fastapi-inspector/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Mehraz Hossain Rumman, home">
+        <span class="brand-mark" aria-hidden="true">MR</span>
+        <span class="brand-name">Mehraz Rumman</span>
+      </a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/resume/">Résumé</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#analysis">Analysis</a></li>
+        <li><a href="/#open-source">Open Source</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li class="nav-contact-item"><a href="/#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-solid btn-sm nav-cta" href="/#contact">Get in touch</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container page">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol><li><a href="/">Mehraz Hossain Rumman</a></li><li aria-current="page">fastapi-inspector</li></ol>
+      </nav>
+      <header class="page-head">
+        <p class="eyebrow">Open-source package · Python · PyPI</p>
+        <h1 class="page-title">fastapi-inspector: observability for FastAPI</h1>
+        <p class="page-lead">fastapi-inspector (repository: fastapi-observer) is middleware that logs every FastAPI request and response as a structured event with method, path, status code and latency. It can store events in memory, JSON, JSON Lines or SQLite and serve a dashboard inside your app. One line to add, no external services.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="https://pypi.org/project/fastapi-inspector/" target="_blank" rel="noopener">pip install fastapi-inspector <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/MehrazRumman/fastapi-observer" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="/fastapi-observer/">Documentation</a>
+        </div>
+      </header>
+
+      <div class="prose">
+        <figure><img src="/assets/img/fastapi-inspector-dashboard.webp" alt="The built-in dashboard listing captured FastAPI request events" width="1200" height="630" loading="lazy"><figcaption>The built-in dashboard, mounted at any path in your app.</figcaption></figure>
+
+        <h2>Features</h2>
+        <ul>
+          <li><strong>One-line middleware</strong> that logs every request and response.</li>
+          <li><strong>Structured events</strong>: typed <code>LogEvent</code> objects with method, path, status code, latency and more.</li>
+          <li><strong>Pluggable storage</strong>: in-memory, JSON file, JSON Lines or SQLite.</li>
+          <li><strong>Filters</strong>: drop health-check noise, log only errors, or set a minimum latency.</li>
+          <li><strong>Built-in dashboard</strong> to browse and inspect events.</li>
+          <li>Plain-text or JSON output, and Python 3.10 to 3.14, tested in CI across every version.</li>
+        </ul>
+
+        <h2>Quick start</h2>
+        <pre><code>pip install fastapi-inspector</code></pre>
+        <pre><code>from fastapi import FastAPI
+from fastapi_inspector import ObserverConfig, ObserverMiddleware, build_dashboard_app
+from fastapi_inspector.storage import InMemoryEventStore
+
+app = FastAPI()
+store = InMemoryEventStore()
+
+app.add_middleware(ObserverMiddleware, config=ObserverConfig(), storage=store)
+app.mount("/dashboard", build_dashboard_app(store, title="Observer Dashboard"))</code></pre>
+        <p>Every request is now logged with method, path, status code and latency, and <code>/dashboard</code> lists the captured events.</p>
+
+        <h2>Filter out noise</h2>
+        <pre><code>from fastapi_inspector import ObserverConfig, ObserverMiddleware, only_errors, min_duration_ms
+
+app.add_middleware(
+    ObserverMiddleware,
+    config=ObserverConfig(handlers=["console"], log_format="json"),
+    event_filters=[only_errors, min_duration_ms(50.0)],
+)</code></pre>
+
+        <h2>Storage backends</h2>
+        <table>
+          <thead><tr><th>Backend</th><th>Class</th><th>Use case</th></tr></thead>
+          <tbody>
+            <tr><td>In-memory</td><td><code>InMemoryEventStore</code></td><td>Development, testing</td></tr>
+            <tr><td>JSON file</td><td><code>JsonFileEventStore</code></td><td>Simple persistence</td></tr>
+            <tr><td>JSON Lines</td><td><code>JsonLinesEventStore</code></td><td>Append-only log files</td></tr>
+            <tr><td>SQLite</td><td><code>SQLiteEventStore</code></td><td>Queryable local storage</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Why I built it</h2>
+        <p>Most FastAPI services need request logs long before they need a full observability stack. fastapi-inspector covers that gap: structured events you can filter and query locally, and a dashboard that ships with the app. It sits beside my work on high-volume event pipelines at Adfinix and my contributions to Celery, Kombu and Django REST Framework.</p>
+
+      </div>
+
+      <aside class="card page-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Need a Python or AdTech backend engineer?</h2>
+        <p>I'm Mehraz Hossain Rumman, a software engineer in Dhaka (UTC+6) building Django, FastAPI and ClickHouse backends for real-time ad-tech. I'm open to backend roles, remote or in Dhaka, and to freelance work.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0183c2a0c4b50eb969" target="_blank" rel="me noopener">Hire on Upwork <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="/resume/">Résumé</a>
+        </div>
+      </aside>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 class="related-head" id="related-title">More from Mehraz</h2>
+        <ul class="related-list">
+          <li><a class="card related-card" href="/"><span class="mono">Portfolio</span><span class="related-title">Everything on one page</span></a></li>
+          <li><a class="card related-card" href="/resume/"><span class="mono">Résumé</span><span class="related-title">Résumé: experience, skills, education</span></a></li>
+          <li><a class="card related-card" href="/projects/gortb/"><span class="mono">Go library</span><span class="related-title">GoRTB: OpenRTB 2.5 for Go</span></a></li>
+          <li><a class="card related-card" href="/projects/dengue-bangladesh/"><span class="mono">Data analysis</span><span class="related-title">Dengue in Bangladesh, 2000–2026</span></a></li>
+          <li><a class="card related-card" href="/projects/bangladesh-road-accidents/"><span class="mono">Data analysis</span><span class="related-title">Bangladesh road accidents, 2021–2026</span></a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Mehraz Hossain Rumman</p>
+    <p class="muted">Python &amp; AdTech software engineer · Dhaka, Bangladesh</p>
+    <a class="to-top" href="#main">Top <span class="arr" aria-hidden="true">↑</span></a>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
