@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoRTB — OpenRTB 2.5 library for Go, by Mehraz Hossain Rumman</title>
+  <meta name="description" content="GoRTB is an open-source OpenRTB 2.5 implementation in Go: typed bid request and response structs, recursive validation and sentinel errors. No dependencies.">
+  <meta name="author" content="Mehraz Hossain Rumman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://mehrazrumman.github.io/projects/gortb/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mehraz Hossain Rumman">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://mehrazrumman.github.io/projects/gortb/">
+  <meta property="og:title" content="GoRTB — OpenRTB 2.5 library for Go, by Mehraz Hossain Rumman">
+  <meta property="og:description" content="GoRTB is an open-source OpenRTB 2.5 implementation in Go: typed bid request and response structs, recursive validation and sentinel errors. No dependencies.">
+  <meta property="og:image" content="https://mehrazrumman.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GoRTB, an OpenRTB 2.5 library for Go by Mehraz Hossain Rumman">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GoRTB — OpenRTB 2.5 library for Go, by Mehraz Hossain Rumman">
+  <meta name="twitter:description" content="GoRTB is an open-source OpenRTB 2.5 implementation in Go: typed bid request and response structs, recursive validation and sentinel errors. No dependencies.">
+  <meta name="twitter:image" content="https://mehrazrumman.github.io/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="GoRTB, an OpenRTB 2.5 library for Go by Mehraz Hossain Rumman">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mehrazrumman.github.io/projects/gortb/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mehraz Hossain Rumman",
+            "item": "https://mehrazrumman.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "GoRTB",
+            "item": "https://mehrazrumman.github.io/projects/gortb/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://mehrazrumman.github.io/projects/gortb/#code",
+        "name": "GoRTB",
+        "alternateName": "gortb",
+        "description": "OpenRTB 2.5 implementation in Go with typed bid request and response structs, recursive validation and exported sentinel errors. Standard library only.",
+        "url": "https://mehrazrumman.github.io/projects/gortb/",
+        "codeRepository": "https://github.com/MehrazRumman/gortb",
+        "programmingLanguage": "Go",
+        "runtimePlatform": "Go 1.13+",
+        "license": "https://opensource.org/licenses/MIT",
+        "keywords": "OpenRTB, OpenRTB 2.5, real-time bidding, RTB, DSP, SSP, ad exchange, AdTech, Go, Golang",
+        "dateCreated": "2025-01-10",
+        "dateModified": "2026-09-09",
+        "author": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "maintainer": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "mainEntityOfPage": "https://mehrazrumman.github.io/projects/gortb/"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Mehraz Hossain Rumman, home">
+        <span class="brand-mark" aria-hidden="true">MR</span>
+        <span class="brand-name">Mehraz Rumman</span>
+      </a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/resume/">Résumé</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#analysis">Analysis</a></li>
+        <li><a href="/#open-source">Open Source</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li class="nav-contact-item"><a href="/#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-solid btn-sm nav-cta" href="/#contact">Get in touch</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container page">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol><li><a href="/">Mehraz Hossain Rumman</a></li><li aria-current="page">GoRTB</li></ol>
+      </nav>
+      <header class="page-head">
+        <p class="eyebrow">Open-source library · Go · MIT</p>
+        <h1 class="page-title">GoRTB: OpenRTB 2.5 for Go</h1>
+        <p class="page-lead">GoRTB is a Go implementation of the OpenRTB 2.5 real-time bidding specification. It gives DSPs, SSPs and ad exchanges typed structs for every request and response object, JSON tags that match the wire format, and <code>Validate()</code> methods that enforce the spec's required fields. It uses only the standard library.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="https://github.com/MehrazRumman/gortb" target="_blank" rel="noopener">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://pkg.go.dev/github.com/MehrazRumman/gortb" target="_blank" rel="noopener">API docs on pkg.go.dev <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <div class="prose">
+        <h2>Why I built it</h2>
+        <p>At Adfinix I work on real-time bidding: DSP and SSP integrations, bid request and response handling, and a mock server for testing them. OpenRTB payloads are big, mostly optional and easy to get subtly wrong. A missing impression ID or a bid priced at zero is only caught when a partner rejects the bid. GoRTB moves those checks into the type system and a single <code>Validate()</code> call, so malformed requests fail fast and with a specific error.</p>
+
+        <h2>Features</h2>
+        <ul>
+          <li>Every OpenRTB 2.5 request and response object: <code>BidRequest</code>, <code>Imp</code>, <code>Banner</code>, <code>Video</code>, <code>Audio</code>, <code>Native</code>, <code>PMP</code>, <code>Deal</code>, <code>Site</code>, <code>App</code>, <code>Device</code>, <code>Geo</code>, <code>User</code>, <code>BidResponse</code>, <code>SeatBid</code>, <code>Bid</code> and the rest.</li>
+          <li>JSON struct tags that match the specification, with optional fields omitted when empty.</li>
+          <li>Recursive validation: a <code>BidRequest</code> validates its impressions, and each <code>Imp</code> validates its banner, video, audio, native, metric and deal objects.</li>
+          <li>Exported sentinel errors (<code>ErrMissingID</code>, <code>ErrNoMediaPresent</code>, <code>ErrInvalidPrice</code>, …), wrapped with context so <code>errors.Is</code> matches them at any depth.</li>
+          <li>Multi-format impressions and an <code>Ext</code> field on every object for exchange-specific extensions such as GDPR consent.</li>
+          <li>No external dependencies. Supports Go 1.13 and later, tested in CI on the oldest supported and the two latest Go releases.</li>
+        </ul>
+
+        <h2>Install</h2>
+        <pre><code>go get github.com/MehrazRumman/gortb</code></pre>
+
+        <h2>Build and validate a bid request</h2>
+        <pre><code>req := &amp;gortb.BidRequest{
+    ID: "bid-req-1",
+    Imp: []gortb.Imp{{
+        ID:          "imp-1",
+        Banner:      &amp;gortb.Banner{W: 300, H: 250},
+        BidFloor:    0.5,
+        BidFloorCur: "USD",
+    }},
+    Site:   &amp;gortb.Site{ID: "site-1", Domain: "example.com"},
+    Device: &amp;gortb.Device{UA: "Mozilla/5.0", IP: "192.0.2.1"},
+    TMax:   120,
+    Cur:    []string{"USD"},
+}
+
+if err := req.Validate(); err != nil {
+    switch {
+    case errors.Is(err, gortb.ErrMissingID), errors.Is(err, gortb.ErrMissingImp):
+        // reject as malformed
+    case errors.Is(err, gortb.ErrNoMediaPresent):
+        // impression offers no banner, video, audio or native object
+    default:
+        log.Printf("invalid bid request: %v", err)
+    }
+}
+
+body, _ := json.Marshal(req)</code></pre>
+
+        <h2>What gets validated</h2>
+        <table>
+          <thead><tr><th>Object</th><th>Rules enforced</th></tr></thead>
+          <tbody>
+            <tr><td><code>BidRequest</code></td><td><code>ID</code> and at least one <code>Imp</code> required; exactly one of <code>Site</code> or <code>App</code>.</td></tr>
+            <tr><td><code>Imp</code></td><td><code>ID</code> required; at least one media object; boolean flags must be 0 or 1; a positive <code>BidFloor</code> needs a <code>BidFloorCur</code>.</td></tr>
+            <tr><td><code>Banner</code></td><td><code>W</code>/<code>H</code> or at least one <code>Format</code>; <code>ExpDir</code> values 1 to 6.</td></tr>
+            <tr><td><code>Video</code> / <code>Audio</code></td><td><code>MIMEs</code> required; video also needs <code>W</code> and <code>H</code>.</td></tr>
+            <tr><td><code>BidResponse</code></td><td><code>ID</code> required; an empty <code>SeatBids</code> is a valid no-bid.</td></tr>
+            <tr><td><code>Bid</code></td><td><code>ID</code> and <code>ImpID</code> required; <code>Price</code> must be greater than 0.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Who it's for</h2>
+        <p>Teams writing a DSP, SSP, ad exchange or bidder in Go who want spec-correct OpenRTB 2.5 types without pulling in a framework, and anyone who needs to test RTB traffic against the specification.</p>
+
+      </div>
+
+      <aside class="card page-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Need a Python or AdTech backend engineer?</h2>
+        <p>I'm Mehraz Hossain Rumman, a software engineer in Dhaka (UTC+6) building Django, FastAPI and ClickHouse backends for real-time ad-tech. I'm open to backend roles, remote or in Dhaka, and to freelance work.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0183c2a0c4b50eb969" target="_blank" rel="me noopener">Hire on Upwork <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="/resume/">Résumé</a>
+        </div>
+      </aside>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 class="related-head" id="related-title">More from Mehraz</h2>
+        <ul class="related-list">
+          <li><a class="card related-card" href="/"><span class="mono">Portfolio</span><span class="related-title">Everything on one page</span></a></li>
+          <li><a class="card related-card" href="/resume/"><span class="mono">Résumé</span><span class="related-title">Résumé: experience, skills, education</span></a></li>
+          <li><a class="card related-card" href="/projects/fastapi-inspector/"><span class="mono">Python package</span><span class="related-title">fastapi-inspector: FastAPI observability</span></a></li>
+          <li><a class="card related-card" href="/projects/dengue-bangladesh/"><span class="mono">Data analysis</span><span class="related-title">Dengue in Bangladesh, 2000–2026</span></a></li>
+          <li><a class="card related-card" href="/projects/bangladesh-road-accidents/"><span class="mono">Data analysis</span><span class="related-title">Bangladesh road accidents, 2021–2026</span></a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Mehraz Hossain Rumman</p>
+    <p class="muted">Python &amp; AdTech software engineer · Dhaka, Bangladesh</p>
+    <a class="to-top" href="#main">Top <span class="arr" aria-hidden="true">↑</span></a>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
