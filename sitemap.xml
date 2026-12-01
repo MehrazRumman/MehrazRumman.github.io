@@ -19,4 +19,53 @@
       <image:loc>https://mehrazrumman.github.io/assets/img/cv-generator-biodata.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/resume/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/projects/gortb/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/projects/fastapi-inspector/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/projects/dengue-bangladesh/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/dengue-map.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/dengue-heat.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/dengue-weekly.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/projects/bangladesh-road-accidents/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/road-accident-map.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/road-deaths.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/road-heat.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/BD-Road-Accident/</loc>
+    <lastmod>2026-10-21</lastmod>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/fastapi-observer/</loc>
+    <lastmod>2026-09-27</lastmod>
+  </url>
 </urlset>
