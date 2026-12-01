@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bangladesh Road Accidents 2021–2026: data analysis &amp; interactive map</title>
+  <meta name="description" content="Road accidents in Bangladesh, 2021–2026: Road Safety Foundation and BRTA data cleaned and analysed by year, vehicle, division and season, with a Bangla map.">
+  <meta name="author" content="Mehraz Hossain Rumman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#09090b">
+  <link rel="canonical" href="https://mehrazrumman.github.io/projects/bangladesh-road-accidents/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mehraz Hossain Rumman">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://mehrazrumman.github.io/projects/bangladesh-road-accidents/">
+  <meta property="og:title" content="Bangladesh Road Accidents 2021–2026: data analysis &amp; interactive map">
+  <meta property="og:description" content="Road accidents in Bangladesh, 2021–2026: Road Safety Foundation and BRTA data cleaned and analysed by year, vehicle, division and season, with a Bangla map.">
+  <meta property="og:image" content="https://mehrazrumman.github.io/assets/img/road-accident-map.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Interactive Bangla map of road deaths by division in Bangladesh, with accident-prone highway spots marked">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bangladesh Road Accidents 2021–2026: data analysis &amp; interactive map">
+  <meta name="twitter:description" content="Road accidents in Bangladesh, 2021–2026: Road Safety Foundation and BRTA data cleaned and analysed by year, vehicle, division and season, with a Bangla map.">
+  <meta name="twitter:image" content="https://mehrazrumman.github.io/assets/img/road-accident-map.webp">
+  <meta name="twitter:image:alt" content="Interactive Bangla map of road deaths by division in Bangladesh, with accident-prone highway spots marked">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Mehraz Hossain Rumman",
+            "item": "https://mehrazrumman.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bangladesh road accidents",
+            "item": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/#article",
+        "headline": "Bangladesh road accidents 2021–2026: data analysis and interactive map",
+        "description": "Road Safety Foundation and BRTA road accident data for Bangladesh, cleaned and analysed by year, vehicle type, division and season, with an interactive Bangla map.",
+        "url": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/",
+        "mainEntityOfPage": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/",
+        "image": "https://mehrazrumman.github.io/assets/img/road-accident-map.webp",
+        "inLanguage": "en",
+        "datePublished": "2026-10-21",
+        "dateModified": "2026-10-21",
+        "author": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "publisher": {
+          "@id": "https://mehrazrumman.github.io/#person"
+        },
+        "about": [
+          "Road traffic accidents",
+          "Road safety",
+          "Bangladesh"
+        ],
+        "spatialCoverage": {
+          "@type": "Country",
+          "name": "Bangladesh"
+        },
+        "temporalCoverage": "2021-01/2026-09",
+        "isBasedOn": "https://github.com/MehrazRumman/BD-Road-Accident",
+        "hasPart": {
+          "@type": "WebApplication",
+          "name": "Bangladesh road accident map (Bangla)",
+          "url": "https://mehrazrumman.github.io/BD-Road-Accident/",
+          "applicationCategory": "DataVisualization",
+          "operatingSystem": "Any",
+          "inLanguage": "bn"
+        },
+        "keywords": "Bangladesh road accidents, road accident statistics Bangladesh, BRTA data, Road Safety Foundation, motorcycle deaths, accident map"
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Mehraz Hossain Rumman, home">
+        <span class="brand-mark" aria-hidden="true">MR</span>
+        <span class="brand-name">Mehraz Rumman</span>
+      </a>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/resume/">Résumé</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#analysis">Analysis</a></li>
+        <li><a href="/#open-source">Open Source</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li class="nav-contact-item"><a href="/#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-solid btn-sm nav-cta" href="/#contact">Get in touch</a>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="container page">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol><li><a href="/">Mehraz Hossain Rumman</a></li><li aria-current="page">Bangladesh road accidents</li></ol>
+      </nav>
+      <header class="page-head">
+        <p class="eyebrow">Data analysis · Road safety · 2021–2026</p>
+        <h1 class="page-title">Bangladesh road accidents, 2021–2026</h1>
+        <p class="page-lead">An analysis of road accidents in Bangladesh from January 2021 to September 2026. It combines Road Safety Foundation figures published in the press with the road transport authority's (BRTA) official monthly reports, transcribed from scanned PDFs and checked against each report's totals. It comes with an interactive Bangla map.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="/BD-Road-Accident/">Open the interactive map</a>
+          <a class="btn btn-ghost" href="https://github.com/MehrazRumman/BD-Road-Accident" target="_blank" rel="noopener">Repository and data <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <div class="prose">
+        <figure><img src="/assets/img/road-accident-map.webp" alt="Interactive Bangla map of road deaths by division in Bangladesh, with accident-prone highway spots marked" width="1200" height="630" loading="lazy"><figcaption>The <a href="/BD-Road-Accident/">interactive map</a>: divisions, all 64 districts and 215 accident-prone highway spots.</figcaption></figure>
+
+        <h2>2025 at a glance</h2>
+        <table>
+          <tbody>
+            <tr><td>Road deaths</td><td class="num"><strong>7,359</strong> (about 20 a day)</td></tr>
+            <tr><td>Accidents</td><td class="num">7,584</td></tr>
+            <tr><td>Injured</td><td class="num">16,476</td></tr>
+            <tr><td>Motorcycle share of deaths</td><td class="num">36%</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Key findings</h2>
+        <ul>
+          <li>Road deaths rose from <strong>6,284 in 2021 to 7,359 in 2025</strong>. 2026 is running about 15% lower than 2025 for the same months.</li>
+          <li>The official BRTA count is about <strong>87–90% of Road Safety Foundation's</strong> for the same months in 2023–2025. In August 2024, the month of the political transition, BRTA recorded only 231 deaths, which points to a reporting gap.</li>
+          <li><strong>Motorcycles account for 35–40% of road deaths</strong> every year, and come first in the BRTA data too. Three-wheelers are second in both.</li>
+          <li><strong>Dhaka division records the most deaths, but per person the risk is highest in Rajshahi, Khulna and Rangpur</strong>: 3.6–3.9 deaths per 100,000 people a year, against 2.9 for Dhaka.</li>
+          <li>Deaths per day are highest from January to June and lowest from August to October. <strong>Eid travel windows have 26–51% more deaths per day</strong> than normal.</li>
+        </ul>
+        <figure><a href="https://github.com/MehrazRumman/BD-Road-Accident/blob/main/figures/01_deaths_per_year.png" target="_blank" rel="noopener"><img src="/assets/img/road-deaths.webp" alt="Chart of road deaths per year in Bangladesh, 2021 to 2026" width="720" height="375" loading="lazy"></a><figcaption>Road deaths per year.</figcaption></figure>
+        <figure><a href="https://github.com/MehrazRumman/BD-Road-Accident/blob/main/figures/08_monthly_heatmap.png" target="_blank" rel="noopener"><img src="/assets/img/road-heat.webp" alt="Heatmap of road deaths per day by month and year" width="720" height="286" loading="lazy"></a><figcaption>Deaths per day, by month and year.</figcaption></figure>
+
+        <h2>Data</h2>
+        <p>Two independent sources are kept as separate series and never added together:</p>
+        <ul>
+          <li><strong>Road Safety Foundation (RSF)</strong>, a Bangladeshi NGO that counts accidents reported by newspapers, online portals and TV. Its monthly figures reach the public only through press articles, so they are transcribed from those, each with a citation.</li>
+          <li><strong>Bangladesh Road Transport Authority (BRTA)</strong> official monthly reports, January 2023 to September 2026, covering all 8 divisions and 13 vehicle types. The reports are scanned PDFs, transcribed by hand and checked against each report's own totals.</li>
+        </ul>
+        <p>Every processed row carries a source and a source URL. Together the two sources cover 61 of the 69 months. Population comes from the 2022 census and boundaries from geoBoundaries.</p>
+
+        <h2>The interactive map</h2>
+        <p>The <a href="/BD-Road-Accident/">Bangla map</a> shows accidents, deaths and injuries by division (BRTA, 2023–2026) with year and month filters, a district filter for all 64 districts, the 215 accident-prone spots on the national highways, a monthly trend from both sources and deaths by vehicle type. Filters are kept in the address, so any view can be shared as a link.</p>
+
+        <h2>Tools</h2>
+        <p>Python, pandas, matplotlib, seaborn and Jupyter for the analysis; Leaflet for the map, built from the processed data by a script in the repository.</p>
+
+      </div>
+
+      <aside class="card page-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Need a Python or AdTech backend engineer?</h2>
+        <p>I'm Mehraz Hossain Rumman, a software engineer in Dhaka (UTC+6) building Django, FastAPI and ClickHouse backends for real-time ad-tech. I'm open to backend roles, remote or in Dhaka, and to freelance work.</p>
+        <div class="page-actions">
+          <a class="btn btn-solid" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0183c2a0c4b50eb969" target="_blank" rel="me noopener">Hire on Upwork <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="/resume/">Résumé</a>
+        </div>
+      </aside>
+
+      <section class="related" aria-labelledby="related-title">
+        <h2 class="related-head" id="related-title">More from Mehraz</h2>
+        <ul class="related-list">
+          <li><a class="card related-card" href="/"><span class="mono">Portfolio</span><span class="related-title">Everything on one page</span></a></li>
+          <li><a class="card related-card" href="/resume/"><span class="mono">Résumé</span><span class="related-title">Résumé: experience, skills, education</span></a></li>
+          <li><a class="card related-card" href="/projects/gortb/"><span class="mono">Go library</span><span class="related-title">GoRTB: OpenRTB 2.5 for Go</span></a></li>
+          <li><a class="card related-card" href="/projects/fastapi-inspector/"><span class="mono">Python package</span><span class="related-title">fastapi-inspector: FastAPI observability</span></a></li>
+          <li><a class="card related-card" href="/projects/dengue-bangladesh/"><span class="mono">Data analysis</span><span class="related-title">Dengue in Bangladesh, 2000–2026</span></a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Mehraz Hossain Rumman</p>
+    <p class="muted">Python &amp; AdTech software engineer · Dhaka, Bangladesh</p>
+    <a class="to-top" href="#main">Top <span class="arr" aria-hidden="true">↑</span></a>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
