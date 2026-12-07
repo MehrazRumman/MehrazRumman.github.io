@@ -1,0 +1,23 @@
+{
+  "name": "Mehraz Hossain Rumman — Python & AdTech Software Engineer",
+  "short_name": "Mehraz Rumman",
+  "description": "Portfolio of Mehraz Hossain Rumman, Python and AdTech software engineer in Dhaka, Bangladesh.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "lang": "en",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

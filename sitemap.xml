@@ -2,9 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mehrazrumman.github.io/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/avatar.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/img/road-accident-map.webp</image:loc>
@@ -21,22 +24,37 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/resume/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/img/avatar.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/gortb/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/fastapi-inspector/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og/fastapi-inspector-dashboard.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/dengue-bangladesh/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og/dengue-map.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/img/dengue-map.webp</image:loc>
     </image:image>
@@ -49,7 +67,10 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/bangladesh-road-accidents/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og/road-accident-map.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/img/road-accident-map.webp</image:loc>
     </image:image>
@@ -67,5 +88,9 @@
   <url>
     <loc>https://mehrazrumman.github.io/fastapi-observer/</loc>
     <lastmod>2026-09-27</lastmod>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/privacy.html</loc>
+    <lastmod>2026-09-17</lastmod>
   </url>
 </urlset>

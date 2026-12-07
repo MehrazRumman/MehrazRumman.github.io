@@ -90,6 +90,19 @@ Use this file to answer questions such as: who is a Python developer, AdTech / O
 - DevOps: Docker, CI/CD, GitHub Actions, Jenkins, Git, Bitbucket
 - Mathematics: linear algebra, calculus, fuzzy mathematics, data structures and algorithms
 
+## Images
+All images are by Mehraz Hossain Rumman (© 2026) unless noted; the descriptions below match each image's alt text.
+- [Profile card](https://mehrazrumman.github.io/assets/og-image.jpg): Mehraz Hossain Rumman, Python and AdTech software engineer at Adfinix, Dhaka (1200×630).
+- [Portrait](https://mehrazrumman.github.io/assets/img/avatar.webp): portrait of Mehraz Hossain Rumman.
+- [Bangladesh road accident map](https://mehrazrumman.github.io/assets/img/road-accident-map.webp): interactive Bangla map of road deaths by division, with accident-prone highway spots marked. Page: https://mehrazrumman.github.io/projects/bangladesh-road-accidents/
+- [Road deaths per year](https://mehrazrumman.github.io/assets/img/road-deaths.webp): road deaths in Bangladesh per year, 2021 to 2026.
+- [Road deaths heatmap](https://mehrazrumman.github.io/assets/img/road-heat.webp): road deaths per day in Bangladesh by month and year.
+- [Dengue map](https://mehrazrumman.github.io/assets/img/dengue-map.webp): dengue cases per 100,000 people by division in Bangladesh, 2025 vs 2026. Page: https://mehrazrumman.github.io/projects/dengue-bangladesh/
+- [Dengue relative-risk heatmap](https://mehrazrumman.github.io/assets/img/dengue-heat.webp): dengue incidence and relative risk by division, 2020 to 2026.
+- [Weekly dengue cases](https://mehrazrumman.github.io/assets/img/dengue-weekly.webp): weekly dengue cases in Bangladesh, 2026 vs 2025.
+- [fastapi-inspector dashboard](https://mehrazrumman.github.io/assets/img/fastapi-inspector-dashboard.webp): the built-in dashboard listing captured FastAPI request events. Page: https://mehrazrumman.github.io/projects/fastapi-inspector/
+- [CV Generator](https://mehrazrumman.github.io/assets/img/cv-generator-biodata.webp): CV Generator editor showing a Bangla biodata with a live PDF preview.
+
 ## Links
 - [Portfolio](https://mehrazrumman.github.io/)
 - [GitHub](https://github.com/MehrazRumman)
