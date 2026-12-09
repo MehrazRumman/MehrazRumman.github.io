@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mehrazrumman.github.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
     </image:image>
@@ -23,15 +23,43 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mehrazrumman.github.io/hire-python-developer/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/adtech-developer/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/web-scraping-services/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mehrazrumman.github.io/python-tutor/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mehrazrumman.github.io/vibe-coded-app-fix/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og/vibe-coded-app-fix.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/resume/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
     </image:image>
@@ -41,14 +69,14 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/gortb/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og-image.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/fastapi-inspector/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og/fastapi-inspector-dashboard.jpg</image:loc>
     </image:image>
@@ -58,7 +86,7 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/dengue-bangladesh/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og/dengue-map.jpg</image:loc>
     </image:image>
@@ -74,7 +102,7 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/projects/bangladesh-road-accidents/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <image:image>
       <image:loc>https://mehrazrumman.github.io/assets/og/road-accident-map.jpg</image:loc>
     </image:image>
@@ -98,6 +126,6 @@
   </url>
   <url>
     <loc>https://mehrazrumman.github.io/privacy.html</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
