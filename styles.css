@@ -528,3 +528,14 @@ a.card:hover, .project:hover { border-color: var(--border-strong); transform: tr
 @media (max-width: 640px) {
   .cv-facts div { grid-template-columns: 1fr; gap: 0.15rem; }
 }
+
+/* Service strip (home) */
+.service-strip { margin-top: 0.5rem; margin-bottom: 1.5rem; }
+.service-card { display: flex; align-items: center; gap: 1.1rem 1.4rem; padding: 1.2rem 1.4rem; }
+.service-copy { display: flex; flex-direction: column; gap: 0.3rem; flex: 1; min-width: 0; }
+.service-title { font-size: 1.2rem; letter-spacing: -0.02em; margin: 0; }
+.service-sub { color: var(--text-2); line-height: 1.55; }
+.service-btn { flex-shrink: 0; }
+@media (max-width: 720px) {
+  .service-card { flex-direction: column; align-items: flex-start; }
+}
