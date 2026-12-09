@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>fastapi-inspector: Logging &amp; Observability for FastAPI</title>
+  <title>fastapi-inspector: FastAPI Logging Middleware &amp; Dashboard</title>
   <meta name="description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
   <meta name="author" content="Mehraz Hossain Rumman">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="Mehraz Hossain Rumman">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://mehrazrumman.github.io/projects/fastapi-inspector/">
-  <meta property="og:title" content="fastapi-inspector: Logging &amp; Observability for FastAPI">
+  <meta property="og:title" content="fastapi-inspector: FastAPI Logging Middleware &amp; Dashboard">
   <meta property="og:description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
   <meta property="og:image" content="https://mehrazrumman.github.io/assets/og/fastapi-inspector-dashboard.jpg">
   <meta property="og:image:secure_url" content="https://mehrazrumman.github.io/assets/og/fastapi-inspector-dashboard.jpg">
@@ -25,9 +25,9 @@
   <meta property="og:image:alt" content="The fastapi-inspector dashboard listing captured FastAPI request events">
   <meta property="article:author" content="https://mehrazrumman.github.io/">
   <meta property="article:published_time" content="2026-02-16">
-  <meta property="article:modified_time" content="2026-09-27">
+  <meta property="article:modified_time" content="2026-12-10T03:00:00+06:00">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="fastapi-inspector: Logging &amp; Observability for FastAPI">
+  <meta name="twitter:title" content="fastapi-inspector: FastAPI Logging Middleware &amp; Dashboard">
   <meta name="twitter:description" content="fastapi-inspector is open-source structured logging and observability middleware for FastAPI, with pluggable storage, filters and a built-in event dashboard.">
   <meta name="twitter:image" content="https://mehrazrumman.github.io/assets/og/fastapi-inspector-dashboard.jpg">
   <meta name="twitter:image:alt" content="The fastapi-inspector dashboard listing captured FastAPI request events">
@@ -93,7 +93,7 @@
           }
         ],
         "dateCreated": "2026-02-16",
-        "dateModified": "2026-09-27",
+        "dateModified": "2026-12-10T03:00:00+06:00",
         "author": {
           "@id": "https://mehrazrumman.github.io/#person"
         },
@@ -130,6 +130,7 @@
       </a>
       <ul class="nav-links" id="nav-menu">
         <li><a href="/">Home</a></li>
+        <li><a href="/#services">Services</a></li>
         <li><a href="/resume/">Résumé</a></li>
         <li><a href="/#projects">Projects</a></li>
         <li><a href="/#analysis">Analysis</a></li>
@@ -213,18 +214,24 @@ app.add_middleware(
           </tbody>
         </table>
 
+        <h2>Requirements: check your Python and FastAPI version</h2>
+        <p>fastapi-inspector supports Python 3.10 to 3.14. To check which version of FastAPI is installed, run either of these in a terminal:</p>
+        <pre><code>pip show fastapi
+python -c "import fastapi; print(fastapi.__version__)"</code></pre>
+        <p>Check your Python version with <code>python --version</code>.</p>
+
         <h2>Why I built it</h2>
         <p>Most FastAPI services need request logs long before they need a full observability stack. fastapi-inspector covers that gap: structured events you can filter and query locally, and a dashboard that ships with the app. It sits beside my work on high-volume event pipelines at Adfinix and my contributions to Celery, Kombu and Django REST Framework.</p>
 
       </div>
 
       <aside class="card page-cta" aria-labelledby="cta-title">
-        <h2 id="cta-title">Need a Python or AdTech backend engineer?</h2>
-        <p>I'm Mehraz Hossain Rumman, a software engineer in Dhaka (UTC+6) building Django, FastAPI and ClickHouse backends for real-time ad-tech. I'm open to backend roles, remote or in Dhaka, and to freelance work.</p>
+        <h2 id="cta-title">Need a FastAPI or Django developer?</h2>
+        <p>I'm Mehraz Hossain Rumman, the author of fastapi-inspector. I build REST APIs and backends with FastAPI, Django and Django REST Framework, and I take freelance Python work.</p>
         <div class="page-actions">
-          <a class="btn btn-solid" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
+          <a class="btn btn-solid" href="/hire-python-developer/">Hire a Python developer</a>
+          <a class="btn btn-ghost" href="mailto:mehrazrumman@gmail.com">mehrazrumman@gmail.com</a>
           <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0183c2a0c4b50eb969" target="_blank" rel="me noopener">Hire on Upwork <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="btn btn-ghost" href="/resume/">Résumé</a>
         </div>
       </aside>
 
@@ -236,6 +243,8 @@ app.add_middleware(
           <li><a class="card related-card" href="/projects/gortb/"><span class="mono">Go library</span><span class="related-title">GoRTB: OpenRTB 2.5 for Go</span></a></li>
           <li><a class="card related-card" href="/projects/dengue-bangladesh/"><span class="mono">Data analysis</span><span class="related-title">Dengue in Bangladesh, 2000–2026</span></a></li>
           <li><a class="card related-card" href="/projects/bangladesh-road-accidents/"><span class="mono">Data analysis</span><span class="related-title">Bangladesh road accidents, 2021–2026</span></a></li>
+          <li><a class="card related-card" href="/hire-python-developer/"><span class="mono">Service</span><span class="related-title">Hire a Python developer: Django &amp; FastAPI</span></a></li>
+          <li><a class="card related-card" href="/adtech-developer/"><span class="mono">Service</span><span class="related-title">AdTech &amp; OpenRTB developer</span></a></li>
         </ul>
       </section>
     </article>
@@ -248,7 +257,11 @@ app.add_middleware(
     <nav class="footer-links" aria-label="More pages">
       <a href="/">Portfolio</a>
       <a href="/resume/">Résumé</a>
+      <a href="/hire-python-developer/">Hire a Python developer</a>
+      <a href="/adtech-developer/">AdTech &amp; OpenRTB developer</a>
+      <a href="/web-scraping-services/">Web scraping services</a>
       <a href="/vibe-coded-app-fix/">Vibe-coded app fix</a>
+      <a href="/python-tutor/">Online Python tutor</a>
       <a href="/projects/gortb/">GoRTB</a>
       <a href="/projects/fastapi-inspector/">fastapi-inspector</a>
       <a href="/projects/dengue-bangladesh/">Dengue in Bangladesh</a>
