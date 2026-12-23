@@ -6,7 +6,7 @@
   <title>Bangladesh Road Accidents 2021–2026: Data Analysis &amp; Map</title>
   <meta name="description" content="Road accidents in Bangladesh, 2021–2026: Road Safety Foundation and BRTA data cleaned and analysed by year, vehicle, division and season, with a Bangla map.">
   <meta name="author" content="Mehraz Hossain Rumman">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#09090b">
   <link rel="canonical" href="https://mehrazrumman.github.io/projects/bangladesh-road-accidents/">
   <link rel="alternate" hreflang="en" href="https://mehrazrumman.github.io/projects/bangladesh-road-accidents/">
@@ -38,6 +38,76 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mehrazrumman.github.io/#person",
+        "name": "Mehraz Hossain Rumman",
+        "url": "https://mehrazrumman.github.io/",
+        "sameAs": [
+          "https://github.com/MehrazRumman",
+          "https://www.linkedin.com/in/mehraz-rumman/"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/#dataset",
+        "name": "Bangladesh road accidents, 2021–2026: accidents, deaths and injuries",
+        "description": "Road accidents, deaths and injuries in Bangladesh from Road Safety Foundation (RSF) reports and Bangladesh Road Transport Authority (BRTA) monthly reports, by month, division and vehicle type, with sources cited in the data.",
+        "url": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/",
+        "sameAs": "https://github.com/MehrazRumman/BD-Road-Accident",
+        "isAccessibleForFree": true,
+        "creator": {
+          "@type": "Person",
+          "@id": "https://mehrazrumman.github.io/#person",
+          "name": "Mehraz Hossain Rumman",
+          "url": "https://mehrazrumman.github.io/"
+        },
+        "temporalCoverage": "2021-01/2026-09",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Bangladesh"
+        },
+        "variableMeasured": [
+          "Road accidents",
+          "Road deaths",
+          "Road injuries"
+        ],
+        "isBasedOn": [
+          "https://brta.gov.bd"
+        ],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "RSF monthly national figures, 2021–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/monthly_national.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "RSF annual national figures, 2021–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/annual_national.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "BRTA monthly national figures, 2023–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_monthly_national.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "BRTA monthly figures by division, 2023–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_division.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "BRTA deaths by vehicle type, 2023–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_vehicle_deaths.csv"
+          }
+        ]
+      },
       {
         "@type": "BreadcrumbList",
         "@id": "https://mehrazrumman.github.io/projects/bangladesh-road-accidents/#breadcrumb",
@@ -295,6 +365,15 @@
           <li><strong>Bangladesh Road Transport Authority (BRTA)</strong> official monthly reports, January 2023 to September 2026, covering all 8 divisions and 13 vehicle types. The reports are scanned PDFs, transcribed by hand and checked against each report's own totals.</li>
         </ul>
         <p>Every processed row carries a source and a source URL. Together the two sources cover 61 of the 69 months. Population comes from the 2022 census and boundaries from geoBoundaries.</p>
+
+        <h2 id="download">Download the data (CSV)</h2>
+        <ul>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/monthly_national.csv">RSF monthly national figures, 2021–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/annual_national.csv">RSF annual national figures, 2021–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_monthly_national.csv">BRTA monthly national figures, 2023–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_division.csv">BRTA monthly figures by division, 2023–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/BD-Road-Accident/main/data/processed/brta_vehicle_deaths.csv">BRTA deaths by vehicle type, 2023–2026</a></li>
+        </ul>
 
         <h2>The interactive map</h2>
         <p>The <a href="/BD-Road-Accident/">Bangla map</a> shows accidents, deaths and injuries by division (BRTA, 2023–2026) with year and month filters, a district filter for all 64 districts, the 215 accident-prone spots on the national highways, a monthly trend from both sources and deaths by vehicle type. Filters are kept in the address, so any view can be shared as a link.</p>
