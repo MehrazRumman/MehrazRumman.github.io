@@ -6,7 +6,7 @@
   <title>Dengue in Bangladesh 2000–2026: Hotspots, Deaths &amp; Season</title>
   <meta name="description" content="Open analysis of dengue in Bangladesh, 2000–2026: hotspot maps by division and district, deaths, case fatality and seasonality from DGHS data.">
   <meta name="author" content="Mehraz Hossain Rumman">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#09090b">
   <link rel="canonical" href="https://mehrazrumman.github.io/projects/dengue-bangladesh/">
   <link rel="alternate" hreflang="en" href="https://mehrazrumman.github.io/projects/dengue-bangladesh/">
@@ -38,6 +38,70 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mehrazrumman.github.io/#person",
+        "name": "Mehraz Hossain Rumman",
+        "url": "https://mehrazrumman.github.io/",
+        "sameAs": [
+          "https://github.com/MehrazRumman",
+          "https://www.linkedin.com/in/mehraz-rumman/"
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://mehrazrumman.github.io/projects/dengue-bangladesh/#dataset",
+        "name": "Dengue in Bangladesh, 2000–2026: cases and deaths",
+        "description": "Dengue cases and deaths in Bangladesh compiled from DGHS surveillance data and published sources: national totals by year from 2000, monthly figures by division, weekly figures by division and yearly cases by district.",
+        "url": "https://mehrazrumman.github.io/projects/dengue-bangladesh/",
+        "sameAs": "https://github.com/MehrazRumman/dengue-analysis",
+        "isAccessibleForFree": true,
+        "creator": {
+          "@type": "Person",
+          "@id": "https://mehrazrumman.github.io/#person",
+          "name": "Mehraz Hossain Rumman",
+          "url": "https://mehrazrumman.github.io/"
+        },
+        "temporalCoverage": "2000/2026",
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Bangladesh"
+        },
+        "variableMeasured": [
+          "Dengue cases",
+          "Dengue deaths",
+          "Incidence per 100,000 people"
+        ],
+        "isBasedOn": [
+          "https://dashboard.dghs.gov.bd/pages/heoc_dengue_v1.php"
+        ],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "National cases and deaths by year, 2000–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/external/national_yearly_2000_2026.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Monthly cases, deaths and climate by division, 2020–2025",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/monthly_division_2020_2025.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Weekly cases by division, 2024–2026",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/dghs_division_weekly_2024_2026.csv"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Yearly cases and incidence by district, 2016–2023",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/district_year_2016_2023.csv"
+          }
+        ]
+      },
       {
         "@type": "BreadcrumbList",
         "@id": "https://mehrazrumman.github.io/projects/dengue-bangladesh/#breadcrumb",
@@ -291,6 +355,14 @@
         <h2>Data and methods</h2>
         <p>Cases are hospitalised dengue cases reported to the Directorate General of Health Services (DGHS). Incidence is cases per 100,000 people using the 2022 census. A division's relative risk is its incidence divided by the national incidence for the same year: 1.75× or more is a hotspot, 1.25–1.75× is elevated. Climate links are Spearman correlations between monthly cases and temperature or humidity 0–3 months earlier.</p>
         <p>Sources include the DGHS dengue dashboard, Hossain et al. (2023) for 2000–2022, a Mendeley dataset of monthly cases and climate by division, district-level DGHS daily reports, Bangladesh Bureau of Statistics census figures and geoBoundaries maps. Every source is cited in the repository.</p>
+
+        <h2 id="download">Download the data (CSV)</h2>
+        <ul>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/external/national_yearly_2000_2026.csv">National cases and deaths by year, 2000–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/monthly_division_2020_2025.csv">Monthly cases, deaths and climate by division, 2020–2025</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/dghs_division_weekly_2024_2026.csv">Weekly cases by division, 2024–2026</a></li>
+          <li><a href="https://raw.githubusercontent.com/MehrazRumman/dengue-analysis/main/data/processed/district_year_2016_2023.csv">Yearly cases and incidence by district, 2016–2023</a></li>
+        </ul>
 
         <h2>Limitations</h2>
         <ul>
